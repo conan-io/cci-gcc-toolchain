@@ -20,6 +20,8 @@
 #                       toolchain targets x86_64, so this also applies on
 #                       arm64 hosts, where the build runs emulated and is slow)
 #     IMAGE_TAG         tag for the built image (default: cci-gcc13:<YYYYMMDD>)
+#     BUILD_DATE        YYYYMMDD used for the tarball name and the compiler version
+#                       string (default: today's date)
 
 set -euo pipefail
 
@@ -33,7 +35,7 @@ if ! grep -q "COPY --from=sysroot-builder ${PREFIX} ${PREFIX}" "${DOCKERFILE}"; 
     exit 1
 fi
 
-DATE="$(date +%Y%m%d)"
+DATE="${BUILD_DATE:-$(date +%Y%m%d)}"
 NAME="gcc13-${DATE}"
 PLATFORM="${DOCKER_PLATFORM:-linux/amd64}"
 IMAGE_TAG="${IMAGE_TAG:-cci-gcc13:${DATE}}"

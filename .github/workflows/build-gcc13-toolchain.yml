@@ -1,0 +1,49 @@
+name: Build GCC 13 toolchain
+
+# Manual run only. Builds the toolchain image on a Linux x86_64 runner, packages
+# /opt/cci/gcc13 as gcc13-<YYYYMMDD>.tar.xz and uploads it as a workflow artifact.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360   # maximum for GitHub-hosted runners
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set build date
+        run: echo "BUILD_DATE=$(date -u +%Y%m%d)" >> "$GITHUB_ENV"
+
+      - name: Build toolchain image and package it
+        run: ./gcc13/build_tarball.sh   # writes gcc13-${BUILD_DATE}.tar.xz in the workspace
+
+      - name: Smoke test the tarball
+        run: |
+          set -euo pipefail
+          sudo mkdir -p /opt/cci/gcc13
+          sudo tar -xJf "gcc13-${BUILD_DATE}.tar.xz" -C /opt/cci/gcc13
+          CC=/opt/cci/gcc13/x86_64-linux-gnu/bin/x86_64-linux-gnu-gcc
+          CXX=/opt/cci/gcc13/x86_64-linux-gnu/bin/x86_64-linux-gnu-g++
+          "$CC" --version | tee version.txt
+          grep -q "cci-gcc13.4-${BUILD_DATE}" version.txt
+          printf '#include <stdio.h>\nint main(void){puts("c ok");return 0;}\n' > t.c
+          printf '#include <iostream>\nint main(){std::cout<<"c++ ok\\n";}\n' > t.cpp
+          "$CC" t.c -o t_c && ./t_c
+          "$CXX" t.cpp -o t_cpp && ./t_cpp
+
+      - name: Checksum
+        run: sha256sum "gcc13-${BUILD_DATE}.tar.xz" | tee "gcc13-${BUILD_DATE}.tar.xz.sha256"
+
+      # Downloadable from the workflow run page (needs a GitHub login).
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gcc13-${{ env.BUILD_DATE }}
+          path: |
+            gcc13-${{ env.BUILD_DATE }}.tar.xz
+            gcc13-${{ env.BUILD_DATE }}.tar.xz.sha256
+          compression-level: 0     # already xz-compressed
+          retention-days: 30

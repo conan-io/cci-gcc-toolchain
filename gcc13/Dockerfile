@@ -217,8 +217,8 @@ COPY pkg-config /opt/cci/gcc13/x86_64-linux-gnu/x86_64-linux-gnu/bin/pkg-config
 # Copy pkg.m4 (needed if anything calls autoreconf)
 COPY pkg.m4 /opt/cci/gcc13/x86_64-linux-gnu/share/aclocal/pkg.m4
 
-# Copy extensions: cci-create and reduce conandata hook and global.conf
-COPY conan-extensions/ /root/.conan2/extensions/
+# Copy conan config
+# COPY conan-extensions/ /root/.conan2/extensions/
 COPY profiles/ /root/.conan2/profiles/
 COPY global.conf /root/.conan2/
 
