@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 360   # maximum for GitHub-hosted runners
     steps:
-      - uses: actions/checkout@v5.1.0
+      - uses: actions/checkout@v7.0.1
 
       - name: Set build date
         run: echo "BUILD_DATE=$(date -u +%Y%m%d)" >> "$GITHUB_ENV"
