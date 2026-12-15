@@ -1,0 +1,262 @@
+--- !ifs-v1
+IfsVersion:      3.0
+SoName:          libudev.so.1
+Target:          { ObjectFormat: ELF, Arch: x86_64, Endianness: little, BitWidth: 64 }
+NeededLibs:
+  - librt.so.1
+  - libpthread.so.0
+  - libc.so.6
+  - ld-linux-x86-64.so.2
+Symbols:
+  - { Name: LIBUDEV_183, Type: Object, Size: 0 }
+  - { Name: LIBUDEV_189, Type: Object, Size: 0 }
+  - { Name: LIBUDEV_196, Type: Object, Size: 0 }
+  - { Name: LIBUDEV_199, Type: Object, Size: 0 }
+  - { Name: LIBUDEV_215, Type: Object, Size: 0 }
+  - { Name: LIBUDEV_247, Type: Object, Size: 0 }
+  - { Name: _ITM_deregisterTMCloneTable, Type: NoType, Undefined: true, Weak: true }
+  - { Name: _ITM_registerTMCloneTable, Type: NoType, Undefined: true, Weak: true }
+  - { Name: __asprintf_chk, Type: Func, Undefined: true }
+  - { Name: __ctype_b_loc, Type: Func, Undefined: true }
+  - { Name: __cxa_finalize, Type: Func, Undefined: true, Weak: true }
+  - { Name: __environ, Type: Object, Size: 0, Undefined: true }
+  - { Name: __errno_location, Type: Func, Undefined: true }
+  - { Name: __explicit_bzero_chk, Type: Func, Undefined: true }
+  - { Name: __fsetlocking, Type: Func, Undefined: true }
+  - { Name: __fxstat64, Type: Func, Undefined: true }
+  - { Name: __fxstatat64, Type: Func, Undefined: true }
+  - { Name: __gmon_start__, Type: NoType, Undefined: true, Weak: true }
+  - { Name: __isoc99_sscanf, Type: Func, Undefined: true }
+  - { Name: __lxstat64, Type: Func, Undefined: true }
+  - { Name: __open64_2, Type: Func, Undefined: true }
+  - { Name: __openat64_2, Type: Func, Undefined: true }
+  - { Name: __progname, Type: Object, Size: 0, Undefined: true }
+  - { Name: __register_atfork, Type: Func, Undefined: true }
+  - { Name: __snprintf_chk, Type: Func, Undefined: true }
+  - { Name: __sprintf_chk, Type: Func, Undefined: true }
+  - { Name: __stack_chk_fail, Type: Func, Undefined: true }
+  - { Name: __tls_get_addr, Type: Func, Undefined: true }
+  - { Name: __vasprintf_chk, Type: Func, Undefined: true }
+  - { Name: __vsnprintf_chk, Type: Func, Undefined: true }
+  - { Name: __xstat64, Type: Func, Undefined: true }
+  - { Name: _environ, Type: Object, Size: 0, Undefined: true, Weak: true }
+  - { Name: abort, Type: Func, Undefined: true }
+  - { Name: access, Type: Func, Undefined: true }
+  - { Name: basename, Type: Func, Undefined: true }
+  - { Name: bind, Type: Func, Undefined: true }
+  - { Name: calloc, Type: Func, Undefined: true }
+  - { Name: chmod, Type: Func, Undefined: true }
+  - { Name: clock_gettime, Type: Func, Undefined: true }
+  - { Name: close, Type: Func, Undefined: true }
+  - { Name: closedir, Type: Func, Undefined: true }
+  - { Name: connect, Type: Func, Undefined: true }
+  - { Name: dirfd, Type: Func, Undefined: true }
+  - { Name: dirname, Type: Func, Undefined: true }
+  - { Name: environ, Type: Object, Size: 0, Undefined: true }
+  - { Name: epoll_ctl, Type: Func, Undefined: true }
+  - { Name: fchmod, Type: Func, Undefined: true }
+  - { Name: fchownat, Type: Func, Undefined: true }
+  - { Name: fclose, Type: Func, Undefined: true }
+  - { Name: fcntl64, Type: Func, Undefined: true }
+  - { Name: fdopen, Type: Func, Undefined: true }
+  - { Name: feof, Type: Func, Undefined: true }
+  - { Name: ferror, Type: Func, Undefined: true }
+  - { Name: fflush, Type: Func, Undefined: true }
+  - { Name: fgetc, Type: Func, Undefined: true }
+  - { Name: fileno, Type: Func, Undefined: true }
+  - { Name: flockfile, Type: Func, Undefined: true }
+  - { Name: fnmatch, Type: Func, Undefined: true }
+  - { Name: fopen64, Type: Func, Undefined: true }
+  - { Name: fputc, Type: Func, Undefined: true }
+  - { Name: fputs, Type: Func, Undefined: true }
+  - { Name: fread, Type: Func, Undefined: true }
+  - { Name: free, Type: Func, Undefined: true }
+  - { Name: fseek, Type: Func, Undefined: true }
+  - { Name: fstatfs64, Type: Func, Undefined: true }
+  - { Name: fsync, Type: Func, Undefined: true }
+  - { Name: funlockfile, Type: Func, Undefined: true }
+  - { Name: futimens, Type: Func, Undefined: true }
+  - { Name: fwrite, Type: Func, Undefined: true }
+  - { Name: get_current_dir_name, Type: Func, Undefined: true }
+  - { Name: getauxval, Type: Func, Undefined: true }
+  - { Name: getenv, Type: Func, Undefined: true }
+  - { Name: getpwuid_r, Type: Func, Undefined: true }
+  - { Name: getrandom, Type: Func, Undefined: true }
+  - { Name: getsockname, Type: Func, Undefined: true }
+  - { Name: getsockopt, Type: Func, Undefined: true }
+  - { Name: gettid, Type: Func, Undefined: true }
+  - { Name: gmtime_r, Type: Func, Undefined: true }
+  - { Name: if_indextoname, Type: Func, Undefined: true }
+  - { Name: inotify_add_watch, Type: Func, Undefined: true }
+  - { Name: inotify_init1, Type: Func, Undefined: true }
+  - { Name: inotify_rm_watch, Type: Func, Undefined: true }
+  - { Name: ioctl, Type: Func, Undefined: true }
+  - { Name: isatty, Type: Func, Undefined: true }
+  - { Name: kill, Type: Func, Undefined: true }
+  - { Name: localtime_r, Type: Func, Undefined: true }
+  - { Name: lseek64, Type: Func, Undefined: true }
+  - { Name: malloc, Type: Func, Undefined: true }
+  - { Name: malloc_usable_size, Type: Func, Undefined: true }
+  - { Name: memchr, Type: Func, Undefined: true }
+  - { Name: memcmp, Type: Func, Undefined: true }
+  - { Name: memcpy, Type: Func, Undefined: true }
+  - { Name: memmove, Type: Func, Undefined: true }
+  - { Name: memset, Type: Func, Undefined: true }
+  - { Name: mkdir, Type: Func, Undefined: true }
+  - { Name: mkostemp64, Type: Func, Undefined: true }
+  - { Name: mmap64, Type: Func, Undefined: true }
+  - { Name: munmap, Type: Func, Undefined: true }
+  - { Name: name_to_handle_at, Type: Func, Undefined: true }
+  - { Name: nl_langinfo, Type: Func, Undefined: true }
+  - { Name: open64, Type: Func, Undefined: true }
+  - { Name: openat64, Type: Func, Undefined: true }
+  - { Name: opendir, Type: Func, Undefined: true }
+  - { Name: parse_printf_format, Type: Func, Undefined: true }
+  - { Name: ppoll, Type: Func, Undefined: true }
+  - { Name: program_invocation_short_name, Type: Object, Size: 0, Undefined: true }
+  - { Name: pthread_once, Type: Func, Undefined: true }
+  - { Name: qsort, Type: Func, Undefined: true }
+  - { Name: rand, Type: Func, Undefined: true }
+  - { Name: read, Type: Func, Undefined: true }
+  - { Name: readdir64, Type: Func, Undefined: true }
+  - { Name: readlinkat, Type: Func, Undefined: true }
+  - { Name: realloc, Type: Func, Undefined: true }
+  - { Name: recv, Type: Func, Undefined: true }
+  - { Name: recvmsg, Type: Func, Undefined: true }
+  - { Name: rename, Type: Func, Undefined: true }
+  - { Name: secure_getenv, Type: Func, Undefined: true }
+  - { Name: sendmsg, Type: Func, Undefined: true }
+  - { Name: setlocale, Type: Func, Undefined: true }
+  - { Name: setsockopt, Type: Func, Undefined: true }
+  - { Name: setvbuf, Type: Func, Undefined: true }
+  - { Name: shutdown, Type: Func, Undefined: true }
+  - { Name: sigdelset, Type: Func, Undefined: true }
+  - { Name: sigisemptyset, Type: Func, Undefined: true }
+  - { Name: sigismember, Type: Func, Undefined: true }
+  - { Name: signalfd, Type: Func, Undefined: true }
+  - { Name: socket, Type: Func, Undefined: true }
+  - { Name: srand, Type: Func, Undefined: true }
+  - { Name: statfs64, Type: Func, Undefined: true }
+  - { Name: statx, Type: Func, Undefined: true }
+  - { Name: stderr, Type: Object, Size: 0, Undefined: true }
+  - { Name: stpcpy, Type: Func, Undefined: true }
+  - { Name: strcasecmp, Type: Func, Undefined: true }
+  - { Name: strchr, Type: Func, Undefined: true }
+  - { Name: strchrnul, Type: Func, Undefined: true }
+  - { Name: strcmp, Type: Func, Undefined: true }
+  - { Name: strcpy, Type: Func, Undefined: true }
+  - { Name: strcspn, Type: Func, Undefined: true }
+  - { Name: strdup, Type: Func, Undefined: true }
+  - { Name: strftime, Type: Func, Undefined: true }
+  - { Name: strlen, Type: Func, Undefined: true }
+  - { Name: strncmp, Type: Func, Undefined: true }
+  - { Name: strndup, Type: Func, Undefined: true }
+  - { Name: strnlen, Type: Func, Undefined: true }
+  - { Name: strpbrk, Type: Func, Undefined: true }
+  - { Name: strrchr, Type: Func, Undefined: true }
+  - { Name: strspn, Type: Func, Undefined: true }
+  - { Name: strstr, Type: Func, Undefined: true }
+  - { Name: strtol, Type: Func, Undefined: true }
+  - { Name: strtoul, Type: Func, Undefined: true }
+  - { Name: strtoull, Type: Func, Undefined: true }
+  - { Name: syscall, Type: Func, Undefined: true }
+  - { Name: sysconf, Type: Func, Undefined: true }
+  - { Name: udev_device_get_action, Type: Func }
+  - { Name: udev_device_get_current_tags_list_entry, Type: Func }
+  - { Name: udev_device_get_devlinks_list_entry, Type: Func }
+  - { Name: udev_device_get_devnode, Type: Func }
+  - { Name: udev_device_get_devnum, Type: Func }
+  - { Name: udev_device_get_devpath, Type: Func }
+  - { Name: udev_device_get_devtype, Type: Func }
+  - { Name: udev_device_get_driver, Type: Func }
+  - { Name: udev_device_get_is_initialized, Type: Func }
+  - { Name: udev_device_get_parent, Type: Func }
+  - { Name: udev_device_get_parent_with_subsystem_devtype, Type: Func }
+  - { Name: udev_device_get_properties_list_entry, Type: Func }
+  - { Name: udev_device_get_property_value, Type: Func }
+  - { Name: udev_device_get_seqnum, Type: Func }
+  - { Name: udev_device_get_subsystem, Type: Func }
+  - { Name: udev_device_get_sysattr_list_entry, Type: Func }
+  - { Name: udev_device_get_sysattr_value, Type: Func }
+  - { Name: udev_device_get_sysname, Type: Func }
+  - { Name: udev_device_get_sysnum, Type: Func }
+  - { Name: udev_device_get_syspath, Type: Func }
+  - { Name: udev_device_get_tags_list_entry, Type: Func }
+  - { Name: udev_device_get_udev, Type: Func }
+  - { Name: udev_device_get_usec_since_initialized, Type: Func }
+  - { Name: udev_device_has_current_tag, Type: Func }
+  - { Name: udev_device_has_tag, Type: Func }
+  - { Name: udev_device_new_from_device_id, Type: Func }
+  - { Name: udev_device_new_from_devnum, Type: Func }
+  - { Name: udev_device_new_from_environment, Type: Func }
+  - { Name: udev_device_new_from_subsystem_sysname, Type: Func }
+  - { Name: udev_device_new_from_syspath, Type: Func }
+  - { Name: udev_device_ref, Type: Func }
+  - { Name: udev_device_set_sysattr_value, Type: Func }
+  - { Name: udev_device_unref, Type: Func }
+  - { Name: udev_enumerate_add_match_is_initialized, Type: Func }
+  - { Name: udev_enumerate_add_match_parent, Type: Func }
+  - { Name: udev_enumerate_add_match_property, Type: Func }
+  - { Name: udev_enumerate_add_match_subsystem, Type: Func }
+  - { Name: udev_enumerate_add_match_sysattr, Type: Func }
+  - { Name: udev_enumerate_add_match_sysname, Type: Func }
+  - { Name: udev_enumerate_add_match_tag, Type: Func }
+  - { Name: udev_enumerate_add_nomatch_subsystem, Type: Func }
+  - { Name: udev_enumerate_add_nomatch_sysattr, Type: Func }
+  - { Name: udev_enumerate_add_syspath, Type: Func }
+  - { Name: udev_enumerate_get_list_entry, Type: Func }
+  - { Name: udev_enumerate_get_udev, Type: Func }
+  - { Name: udev_enumerate_new, Type: Func }
+  - { Name: udev_enumerate_ref, Type: Func }
+  - { Name: udev_enumerate_scan_devices, Type: Func }
+  - { Name: udev_enumerate_scan_subsystems, Type: Func }
+  - { Name: udev_enumerate_unref, Type: Func }
+  - { Name: udev_get_log_priority, Type: Func }
+  - { Name: udev_get_userdata, Type: Func }
+  - { Name: udev_hwdb_get_properties_list_entry, Type: Func }
+  - { Name: udev_hwdb_new, Type: Func }
+  - { Name: udev_hwdb_ref, Type: Func }
+  - { Name: udev_hwdb_unref, Type: Func }
+  - { Name: udev_list_entry_get_by_name, Type: Func }
+  - { Name: udev_list_entry_get_name, Type: Func }
+  - { Name: udev_list_entry_get_next, Type: Func }
+  - { Name: udev_list_entry_get_value, Type: Func }
+  - { Name: udev_monitor_enable_receiving, Type: Func }
+  - { Name: udev_monitor_filter_add_match_subsystem_devtype, Type: Func }
+  - { Name: udev_monitor_filter_add_match_tag, Type: Func }
+  - { Name: udev_monitor_filter_remove, Type: Func }
+  - { Name: udev_monitor_filter_update, Type: Func }
+  - { Name: udev_monitor_get_fd, Type: Func }
+  - { Name: udev_monitor_get_udev, Type: Func }
+  - { Name: udev_monitor_new_from_netlink, Type: Func }
+  - { Name: udev_monitor_receive_device, Type: Func }
+  - { Name: udev_monitor_ref, Type: Func }
+  - { Name: udev_monitor_set_receive_buffer_size, Type: Func }
+  - { Name: udev_monitor_unref, Type: Func }
+  - { Name: udev_new, Type: Func }
+  - { Name: udev_queue_flush, Type: Func }
+  - { Name: udev_queue_get_fd, Type: Func }
+  - { Name: udev_queue_get_kernel_seqnum, Type: Func }
+  - { Name: udev_queue_get_queue_is_empty, Type: Func }
+  - { Name: udev_queue_get_queued_list_entry, Type: Func }
+  - { Name: udev_queue_get_seqnum_is_finished, Type: Func }
+  - { Name: udev_queue_get_seqnum_sequence_is_finished, Type: Func }
+  - { Name: udev_queue_get_udev, Type: Func }
+  - { Name: udev_queue_get_udev_is_active, Type: Func }
+  - { Name: udev_queue_get_udev_seqnum, Type: Func }
+  - { Name: udev_queue_new, Type: Func }
+  - { Name: udev_queue_ref, Type: Func }
+  - { Name: udev_queue_unref, Type: Func }
+  - { Name: udev_ref, Type: Func }
+  - { Name: udev_set_log_fn, Type: Func }
+  - { Name: udev_set_log_priority, Type: Func }
+  - { Name: udev_set_userdata, Type: Func }
+  - { Name: udev_unref, Type: Func }
+  - { Name: udev_util_encode_string, Type: Func }
+  - { Name: umask, Type: Func, Undefined: true }
+  - { Name: ungetc, Type: Func, Undefined: true }
+  - { Name: unlink, Type: Func, Undefined: true }
+  - { Name: usleep, Type: Func, Undefined: true }
+  - { Name: waitid, Type: Func, Undefined: true }
+  - { Name: writev, Type: Func, Undefined: true }
+...

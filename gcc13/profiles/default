@@ -1,0 +1,18 @@
+[settings]
+arch=x86_64
+build_type=Release
+compiler=gcc
+compiler.cppstd=gnu17
+compiler.libcxx=libstdc++11
+compiler.version=13
+os=Linux
+
+[buildenv]
+PATH+=(path)/opt/cci/gcc13/x86_64-linux-gnu/x86_64-linux-gnu/bin
+ACLOCAL_PATH+=(path)/opt/cci/gcc13/x86_64-linux-gnu/share/aclocal
+qt/5*:PKG_CONFIG=/opt/cci/gcc13/x86_64-linux-gnu/x86_64-linux-gnu/bin/pkg-config
+
+[conf]
+tools.build:compiler_executables={"c":"/opt/cci/gcc13/x86_64-linux-gnu/bin/x86_64-linux-gnu-gcc", "cpp":"/opt/cci/gcc13/x86_64-linux-gnu/bin/x86_64-linux-gnu-g++"}
+tools.gnu:pkg_config=/opt/cci/gcc13/x86_64-linux-gnu/x86_64-linux-gnu/bin/pkg-config
+tools.system.package_manager:mode=report
