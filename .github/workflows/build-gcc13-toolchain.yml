@@ -39,7 +39,7 @@ jobs:
         run: sha256sum "gcc13-${BUILD_DATE}.tar.xz" | tee "gcc13-${BUILD_DATE}.tar.xz.sha256"
 
       # Downloadable from the workflow run page (needs a GitHub login).
-      - uses: actions/upload-artifact@v6.0.0
+      - uses: actions/upload-artifact@v7.0.2
         with:
           name: gcc13-${{ env.BUILD_DATE }}
           path: |
