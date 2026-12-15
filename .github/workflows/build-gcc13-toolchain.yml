@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 360   # maximum for GitHub-hosted runners
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5.1.0
 
       - name: Set build date
         run: echo "BUILD_DATE=$(date -u +%Y%m%d)" >> "$GITHUB_ENV"
@@ -39,7 +39,7 @@ jobs:
         run: sha256sum "gcc13-${BUILD_DATE}.tar.xz" | tee "gcc13-${BUILD_DATE}.tar.xz.sha256"
 
       # Downloadable from the workflow run page (needs a GitHub login).
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6.0.0
         with:
           name: gcc13-${{ env.BUILD_DATE }}
           path: |
